@@ -1,4 +1,5 @@
 import { gallery } from '../data/siteData';
+import { asset } from '../lib/asset';
 import SectionHeader from './SectionHeader';
 
 export default function Gallery() {
@@ -12,7 +13,7 @@ export default function Gallery() {
           {gallery.items.map(({ src, size, alt, className }) => (
             <li key={src} className={`group overflow-hidden rounded-lg bg-ocean ${className}`} data-reveal>
               <img
-                src={src}
+                src={asset(src)}
                 alt={alt}
                 width={size[0]}
                 height={size[1]}

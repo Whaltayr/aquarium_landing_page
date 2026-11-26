@@ -1,3 +1,5 @@
+import { asset } from '../lib/asset';
+
 export default function ServiceCard({ item }) {
   const [width, height] = item.size;
   return (
@@ -6,7 +8,7 @@ export default function ServiceCard({ item }) {
       data-reveal
     >
       <img
-        src={item.image}
+        src={asset(item.image)}
         alt={item.alt}
         width={width}
         height={height}

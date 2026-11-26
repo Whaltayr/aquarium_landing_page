@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { asset } from '../lib/asset';
 import { hero } from '../data/siteData';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 import Button from './Button';
@@ -19,13 +20,13 @@ export default function Hero() {
   return (
     <section id="inicio" className="relative isolate flex min-h-svh flex-col justify-end overflow-hidden bg-navy text-white">
       {/* The still is always present, so a missing or blocked video never leaves a gap. */}
-      <img src={hero.poster} alt="" fetchPriority="high" className="absolute inset-0 -z-30 size-full object-cover" />
+      <img src={asset(hero.poster)} alt="" fetchPriority="high" className="absolute inset-0 -z-30 size-full object-cover" />
       {showVideo && (
         <video
           ref={videoRef}
           className="absolute inset-0 -z-20 size-full object-cover"
-          src={hero.video}
-          poster={hero.poster}
+          src={asset(hero.video)}
+          poster={asset(hero.poster)}
           autoPlay
           muted
           loop

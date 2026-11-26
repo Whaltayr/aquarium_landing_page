@@ -1,4 +1,5 @@
 import { about } from '../data/siteData';
+import { asset } from '../lib/asset';
 import { Eyebrow } from './SectionHeader';
 
 export default function About() {
@@ -25,7 +26,7 @@ export default function About() {
         <div className="lg:col-span-6 lg:col-start-7" data-reveal>
           <div className="overflow-hidden rounded-lg bg-ocean">
             <img
-              src={about.image}
+              src={asset(about.image)}
               alt={about.alt}
               width={about.size[0]}
               height={about.size[1]}
