@@ -5,6 +5,7 @@ import Gallery from './components/Gallery';
 import Hero from './components/Hero';
 import Navbar from './components/Navbar';
 import Services from './components/Services';
+import WhatsAppButton from './components/WhatsAppButton';
 import { useReveal } from './hooks/useReveal';
 
 export default function App() {
@@ -27,6 +28,7 @@ export default function App() {
         <About />
       </main>
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 }

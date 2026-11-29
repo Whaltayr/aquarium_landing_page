@@ -10,10 +10,10 @@ export const company = {
 
 // Leave a field empty ('') and its link is simply not shown.
 export const contact = {
-  whatsapp: "", // international format, e.g. '+244 900 000 000'
+  whatsapp: "+244 924 147 665", // international format
   whatsappMessage: "Olá! Gostaria de saber mais sobre os vossos serviços.",
   phone: "",
-  email: "",
+  email: "heberjustino1@hotmail.com",
   location: "",
   instagram: "", // full profile URL
   facebook: "", // full profile URL
