@@ -50,7 +50,7 @@ export const services = {
       title: "Construção de cascatas",
       description:
         "Criamos cascatas decorativas que combinam água, natureza e design para transformar os seus espaços.",
-      image: "/images/services/piscina.jpeg",
+      image: "/images/services/about.jpeg",
       size: [1400, 1000],
       alt: "Cascata decorativa com pedras naturais, água a correr e vegetação.",
       className: "lg:col-span-7 lg:h-[30rem]",
