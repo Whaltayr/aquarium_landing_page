@@ -50,7 +50,7 @@ export const services = {
       title: "Construção de cascatas",
       description:
         "Criamos cascatas decorativas que combinam água, natureza e design para transformar os seus espaços.",
-      image: "/images/services/about.jpeg",
+      image: "/images/services/piscina.jpeg",
       size: [1400, 1000],
       alt: "Cascata decorativa com pedras naturais, água a correr e vegetação.",
       className: "lg:col-span-7 lg:h-[30rem]",
@@ -70,7 +70,7 @@ export const services = {
       title: "Manutenção de aquários",
       description:
         "Prestamos serviços de manutenção para ajudar a preservar a limpeza, o equilíbrio e a qualidade dos seus aquários.",
-      image: "/images/services/aquario4.jpeg",
+      image: "/images/services/about.jpeg",
       size: [1200, 1000],
       alt: "Aquário limpo e bem mantido, com filtro e equipamento de limpeza.",
       className: "lg:col-span-4 lg:h-[26rem]",
@@ -111,7 +111,7 @@ export const gallery = {
   // `className` carries mobile (2 columns) and desktop (12 columns) grid placement.
   items: [
     {
-      src: "/images/gallery/pj1.jpeg",
+      src: "/images/za.jpeg",
       size: [1400, 1100],
       alt: "Aquário de grandes dimensões com peixes ornamentais e plantas.",
       className: "col-span-2 row-span-2 lg:col-span-7 lg:row-span-8",
